@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-17T20:35:01+00:00",
-  "window_start": "2026-12-03",
+  "updated_at": "2026-12-18T05:25:36+00:00",
+  "window_start": "2026-12-04",
   "items": [
     {
       "id": "doi:10.1002/bmc.70665",
@@ -21,51 +21,51 @@
         "Data & software"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
-      "id": "doi:10.7150/ijbs.137518",
-      "title": "A Novel Engineered Peptide Disrupting Lactate Dehydrogenase A Function: Potentiation by Salmonella Precision Delivery for Cancer Therapy.",
-      "url": "https://doi.org/10.7150/ijbs.137518",
-      "published": "2027-01-01",
-      "source": "International journal of biological sciences",
+      "id": "doi:10.1021/acs.jcim.6c02746",
+      "title": "LigQ2: a Modular Framework for Protein Sequence-Guided Ligand Prioritization and Chemical Retrieval",
+      "url": "https://doi.org/10.1021/acs.jcim.6c02746",
+      "published": "2026-12-18",
+      "source": "Journal of Chemical Information and Modeling",
       "kind": "Journals",
-      "doi": "10.7150/ijbs.137518",
-      "collected_from": "epmc-biologics",
-      "subjects": [
-        "Peptides"
-      ],
-      "methods": [
-        "ADMET & properties"
-      ],
-      "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
-      "id": "doi:10.1038/s41598-026-78655-3",
-      "title": "Machine learning-driven identification of potential VEGFR2-targeting candidates for hepatocellular carcinoma: an integrated computational study",
-      "url": "https://doi.org/10.1038/s41598-026-78655-3",
-      "published": "2026-12-17",
-      "source": "Scientific Reports",
-      "kind": "Journals",
-      "doi": "10.1038/s41598-026-78655-3",
-      "collected_from": "scientific-reports",
+      "doi": "10.1021/acs.jcim.6c02746",
+      "collected_from": "jcim",
       "subjects": [
         "Small molecules"
       ],
       "methods": [
         "Cheminformatics",
-        "Docking & screening",
-        "Affinity & simulation",
-        "ADMET & properties",
-        "AI & machine learning",
         "Data & software"
       ],
-      "relevance": 100,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "https://github.com/krishnatheaverage/relyr",
+      "title": "krishnatheaverage/relyr",
+      "url": "https://github.com/krishnatheaverage/relyr",
+      "published": "2026-12-18",
+      "source": "GitHub",
+      "kind": "Code",
+      "doi": null,
+      "code_url": "https://github.com/krishnatheaverage/relyr",
+      "event": "New repository",
+      "stars": 0,
+      "collected_from": "github",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Cheminformatics",
+        "ADMET & properties"
+      ],
+      "relevance": 75,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014202/v1",
@@ -87,8 +87,8 @@
         "Data & software"
       ],
       "relevance": 100,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014205/v1",
@@ -110,7 +110,29 @@
       ],
       "relevance": 95,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.64898/2026.12.16.774716",
+      "title": "The last mile problem in antibody design: benchmarking inverse folding and de novo generative models against computed binding free energies.",
+      "url": "https://doi.org/10.64898/2026.12.16.774716",
+      "published": "2026-12-17",
+      "source": "Europe PMC",
+      "kind": "Preprints",
+      "doi": "10.64898/2026.12.16.774716",
+      "collected_from": "epmc-biologics",
+      "subjects": [
+        "Antibodies",
+        "Protein design"
+      ],
+      "methods": [
+        "Affinity & simulation",
+        "Generative design",
+        "Data & software"
+      ],
+      "relevance": 90,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014080/v2",
@@ -130,8 +152,8 @@
         "Data & software"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c02799",
@@ -152,7 +174,27 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.21203/rs.3.rs-11670960/v1",
+      "title": "Multidimensional Dysregulation and Clinical Prognostic Value of FLOT2 in Pan Cancer Multiomics Analysis and Identification of Targeted Small Molecule Inhibitors",
+      "url": "https://doi.org/10.21203/rs.3.rs-11670960/v1",
+      "published": "2026-12-17",
+      "source": "Europe PMC",
+      "kind": "Preprints",
+      "doi": "10.21203/rs.3.rs-11670960/v1",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Docking & screening",
+        "Data & software"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014210/v1",
@@ -173,8 +215,153 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.28900",
+      "title": "Latent-X3: Antibody Design for Frontier Therapeutic Challenges",
+      "url": "https://arxiv.org/abs/2612.28900v1",
+      "published": "2026-12-17",
+      "source": "arXiv",
+      "kind": "Preprints",
+      "doi": null,
+      "collected_from": "arxiv",
+      "subjects": [
+        "Peptides",
+        "Antibodies"
+      ],
+      "methods": [
+        "Generative design",
+        "Data & software"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1021/acs.jmedchem.6c03164",
+      "title": "Identification of Pyrrole-2-Carboxamides as Selective CB2R Agonists with Favorable Pharmacokinetic Profiles for the Treatment of Hepatic Fibrosis",
+      "url": "https://doi.org/10.1021/acs.jmedchem.6c03164",
+      "published": "2026-12-17",
+      "source": "Journal of Medicinal Chemistry",
+      "kind": "Journals",
+      "doi": "10.1021/acs.jmedchem.6c03164",
+      "collected_from": "jmedchem",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Docking & screening",
+        "ADMET & properties"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.21203/rs.3.rs-11731181/v1",
+      "title": "Adaptive Fragment-enhanced D-MPNN for Molecular Property Prediction",
+      "url": "https://doi.org/10.21203/rs.3.rs-11731181/v1",
+      "published": "2026-12-17",
+      "source": "Europe PMC",
+      "kind": "Preprints",
+      "doi": "10.21203/rs.3.rs-11731181/v1",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Discovery methods"
+      ],
+      "methods": [
+        "ADMET & properties",
+        "AI & machine learning",
+        "Data & software",
+        "Experimental discovery"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.64898/2026.12.15.774331",
+      "title": "Patient-specific digital brain twins support the therapeutic potential of psilocybin in disorders of consciousness",
+      "url": "https://doi.org/10.64898/2026.12.15.774331",
+      "published": "2026-12-17",
+      "source": "Europe PMC",
+      "kind": "Preprints",
+      "doi": "10.64898/2026.12.15.774331",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Discovery methods"
+      ],
+      "methods": [
+        "Docking & screening"
+      ],
+      "relevance": 80,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "https://github.com/PastLiiight/pubmed-biomed-n8n-starter",
+      "title": "PastLiiight/pubmed-biomed-n8n-starter",
+      "url": "https://github.com/PastLiiight/pubmed-biomed-n8n-starter",
+      "published": "2026-12-17",
+      "source": "GitHub",
+      "kind": "Code",
+      "doi": null,
+      "code_url": "https://github.com/PastLiiight/pubmed-biomed-n8n-starter",
+      "event": "New repository",
+      "stars": 0,
+      "collected_from": "github",
+      "subjects": [
+        "Target discovery"
+      ],
+      "methods": [
+        "Data & software"
+      ],
+      "relevance": 80,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1021/acs.jmedchem.6c03071",
+      "title": "Next-Generation FGFR2-Targeted Therapy with Improved Isoform Selectivity and Overcoming Clinical Resistance",
+      "url": "https://doi.org/10.1021/acs.jmedchem.6c03071",
+      "published": "2026-12-17",
+      "source": "Journal of Medicinal Chemistry",
+      "kind": "Journals",
+      "doi": "10.1021/acs.jmedchem.6c03071",
+      "collected_from": "jmedchem",
+      "subjects": [
+        "Antibodies",
+        "Other modalities"
+      ],
+      "methods": [
+        "Discovery research"
+      ],
+      "relevance": 80,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.14519",
+      "title": "LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation",
+      "url": "https://arxiv.org/abs/2612.14519v2",
+      "published": "2026-12-17",
+      "source": "arXiv",
+      "kind": "Preprints",
+      "doi": null,
+      "collected_from": "arxiv",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Cheminformatics",
+        "Generative design",
+        "Data & software"
+      ],
+      "relevance": 80,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s13020-026-01555-1",
@@ -192,8 +379,8 @@
         "Generative design"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jafc.6c04616",
@@ -213,8 +400,28 @@
         "AI & machine learning"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1021/acs.jmedchem.6c01854",
+      "title": "Discovery of a Naphthyridine Series of KLHL12-Based PROTACs",
+      "url": "https://doi.org/10.1021/acs.jmedchem.6c01854",
+      "published": "2026-12-17",
+      "source": "Journal of Medicinal Chemistry",
+      "kind": "Journals",
+      "doi": "10.1021/acs.jmedchem.6c01854",
+      "collected_from": "jmedchem",
+      "subjects": [
+        "Small molecules",
+        "Other modalities"
+      ],
+      "methods": [
+        "Discovery research"
+      ],
+      "relevance": 80,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c03292",
@@ -234,27 +441,26 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
-      "id": "doi:10.1038/s41598-026-83808-5",
-      "title": "EG-FETs equipped with selected aptamers as specificity determinants for sensitive quantification of the WHO priority pathogenic yeast Cryptococcus neoformans",
-      "url": "https://doi.org/10.1038/s41598-026-83808-5",
+      "id": "doi:10.26434/chemrxiv.15014329/v1",
+      "title": "A Perspective on Bottom-Up Molecular Spin Platforms",
+      "url": "https://doi.org/10.26434/chemrxiv.15014329/v1",
       "published": "2026-12-17",
-      "source": "Scientific Reports",
-      "kind": "Journals",
-      "doi": "10.1038/s41598-026-83808-5",
-      "collected_from": "scientific-reports",
+      "source": "ChemRxiv",
+      "kind": "Preprints",
+      "doi": "10.26434/chemrxiv.15014329/v1",
+      "collected_from": "chemrxiv",
       "subjects": [
-        "Discovery methods"
+        "Small molecules"
       ],
       "methods": [
-        "Affinity & simulation",
-        "Experimental discovery"
+        "Data & software"
       ],
-      "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "relevance": 80,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014218/v1",
@@ -273,8 +479,27 @@
         "Data & software"
       ],
       "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1021/acs.jmedchem.6c03822",
+      "title": "Correction to “Identification of Novel Acylthiourea-Based PROTACs Exhibiting Broad-Spectrum Antiviral Activity against Enteroviruses”",
+      "url": "https://doi.org/10.1021/acs.jmedchem.6c03822",
+      "published": "2026-12-17",
+      "source": "Journal of Medicinal Chemistry",
+      "kind": "Journals",
+      "doi": "10.1021/acs.jmedchem.6c03822",
+      "collected_from": "jmedchem",
+      "subjects": [
+        "Other modalities"
+      ],
+      "methods": [
+        "Discovery research"
+      ],
+      "relevance": 70,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/3447nazmul/molverdict",
@@ -315,8 +540,8 @@
         "Data & software"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-80019-4",
@@ -336,7 +561,27 @@
       ],
       "relevance": 65,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1177/19373368261516948",
+      "title": "Mechanosensing-Guided Restoration of Internal Anal Sphincter Basal Tone in Fecal Incontinence.",
+      "url": "https://doi.org/10.1177/19373368261516948",
+      "published": "2026-12-17",
+      "source": "Tissue engineering. Part B, Reviews",
+      "kind": "Journals",
+      "doi": "10.1177/19373368261516948",
+      "collected_from": "epmc-modalities",
+      "subjects": [
+        "Other modalities"
+      ],
+      "methods": [
+        "Generative design",
+        "Data & software"
+      ],
+      "relevance": 65,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014212/v1",
@@ -356,7 +601,68 @@
       ],
       "relevance": 65,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1021/acs.jmedchem.6c02419",
+      "title": "Library-Guided Identification of Dual Piperazine Ligands Enables Lung-Enriched Paclitaxel Small-Molecule Drug Conjugates for Small Cell Lung Cancer",
+      "url": "https://doi.org/10.1021/acs.jmedchem.6c02419",
+      "published": "2026-12-17",
+      "source": "Journal of Medicinal Chemistry",
+      "kind": "Journals",
+      "doi": "10.1021/acs.jmedchem.6c02419",
+      "collected_from": "jmedchem",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "ADMET & properties"
+      ],
+      "relevance": 60,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1021/acs.jmedchem.6c01921",
+      "title": "From Selective to Dual: A Unique Strategy to Design Potent p300/CBP and BET Bromodomain Inhibitors for Castration-Resistant Prostate Cancer",
+      "url": "https://doi.org/10.1021/acs.jmedchem.6c01921",
+      "published": "2026-12-17",
+      "source": "Journal of Medicinal Chemistry",
+      "kind": "Journals",
+      "doi": "10.1021/acs.jmedchem.6c01921",
+      "collected_from": "jmedchem",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Docking & screening"
+      ],
+      "relevance": 60,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.64898/2026.12.10.772941",
+      "title": "Exploration and development of a solvation-aware paradigm for molecular docking with HydratedDock",
+      "url": "https://doi.org/10.64898/2026.12.10.772941",
+      "published": "2026-12-16",
+      "source": "Europe PMC",
+      "kind": "Preprints",
+      "doi": "10.64898/2026.12.10.772941",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Docking & screening",
+        "Affinity & simulation",
+        "Generative design",
+        "AI & machine learning",
+        "Data & software"
+      ],
+      "relevance": 100,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s11033-026-13247-y",
@@ -377,8 +683,8 @@
         "Experimental discovery"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.21203/rs.3.rs-12003817/v1",
@@ -400,7 +706,7 @@
       ],
       "relevance": 95,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11579363/v1",
@@ -422,8 +728,8 @@
         "Experimental discovery"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014103/v1",
@@ -443,8 +749,8 @@
         "Data & software"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1371/journal.pone.0364584",
@@ -464,8 +770,8 @@
         "Experimental discovery"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11883534/v1",
@@ -485,8 +791,8 @@
         "Data & software"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1371/journal.pone.0364185",
@@ -506,8 +812,8 @@
         "ADMET & properties"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s11033-026-13315-3",
@@ -527,8 +833,8 @@
         "Experimental discovery"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c03704",
@@ -550,7 +856,28 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1039/d6ra09254c",
+      "title": "Design, synthesis, in silico evaluation, and ACE inhibitory activity of formyl pyrazoline-derived hydrazones with cytotoxicity assessment against the MCF-7 human breast cancer cell line.",
+      "url": "https://doi.org/10.1039/d6ra09254c",
+      "published": "2026-12-16",
+      "source": "RSC advances",
+      "kind": "Journals",
+      "doi": "10.1039/d6ra09254c",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Docking & screening",
+        "Affinity & simulation",
+        "ADMET & properties"
+      ],
+      "relevance": 90,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.jbiosc.2026.10.008",
@@ -572,8 +899,8 @@
         "Data & software"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s12010-026-05992-4",
@@ -593,8 +920,31 @@
         "Experimental discovery"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "https://github.com/iawnix/DrugSkills",
+      "title": "iawnix/DrugSkills",
+      "url": "https://github.com/iawnix/DrugSkills",
+      "published": "2026-12-16",
+      "source": "GitHub",
+      "kind": "Code",
+      "doi": null,
+      "code_url": "https://github.com/iawnix/DrugSkills",
+      "event": "New repository",
+      "stars": 0,
+      "collected_from": "github",
+      "subjects": [
+        "Discovery methods"
+      ],
+      "methods": [
+        "Docking & screening",
+        "Synthesis planning"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.25694",
@@ -614,7 +964,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-17T05:53:54+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s13045-026-01882-8",
@@ -634,8 +984,8 @@
         "Generative design"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acschemneuro.6c00642",
@@ -654,8 +1004,8 @@
         "Affinity & simulation"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014108/v1",
@@ -675,7 +1025,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1093/jambio/lxag305",
@@ -695,7 +1045,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.27101",
@@ -715,7 +1065,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-17T05:53:54+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1109/jbhi.2026.3764271",
@@ -734,8 +1084,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s40643-026-01180-8",
@@ -755,7 +1105,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014099/v1",
@@ -776,8 +1126,51 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1007/s43441-026-01090-z",
+      "title": "Advancing Model-Informed Drug Development through Artificial Intelligence and Causal Machine Learning: Towards a Continuously Updating Evidence Ecosystem.",
+      "url": "https://doi.org/10.1007/s43441-026-01090-z",
+      "published": "2026-12-16",
+      "source": "Therapeutic innovation & regulatory science",
+      "kind": "Journals",
+      "doi": "10.1007/s43441-026-01090-z",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Small molecules",
+        "Target discovery"
+      ],
+      "methods": [
+        "ADMET & properties",
+        "AI & machine learning"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "https://github.com/bocchitheduel/casmi26-wave4b-private-best",
+      "title": "bocchitheduel/casmi26-wave4b-private-best",
+      "url": "https://github.com/bocchitheduel/casmi26-wave4b-private-best",
+      "published": "2026-12-16",
+      "source": "GitHub",
+      "kind": "Code",
+      "doi": null,
+      "code_url": "https://github.com/bocchitheduel/casmi26-wave4b-private-best",
+      "event": "New repository",
+      "stars": 0,
+      "collected_from": "github",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Cheminformatics"
+      ],
+      "relevance": 80,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://medchemash.substack.com/p/what-are-the-real-challenges-for",
@@ -838,7 +1231,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014114/v1",
@@ -856,8 +1249,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jnatprod.6c01253",
@@ -875,8 +1268,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014113/v1",
@@ -894,8 +1287,8 @@
         "Cheminformatics"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/anie.4324484",
@@ -914,7 +1307,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s00204-026-04668-6",
@@ -932,8 +1325,8 @@
         "AI & machine learning"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://europepmc.org/article/PMC/PMC13871405",
@@ -973,7 +1366,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/advs.79358",
@@ -992,8 +1385,8 @@
         "Affinity & simulation"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://medchemash.substack.com/p/dario-amodei-hepatitis-c-and-ai",
@@ -1033,8 +1426,8 @@
         "Generative design"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014172/v1",
@@ -1054,8 +1447,8 @@
         "Data & software"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/adhm.72149",
@@ -1073,8 +1466,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.14.773951",
@@ -1093,8 +1486,8 @@
         "Experimental discovery"
       ],
       "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02659",
@@ -1115,7 +1508,26 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1039/d6ra10445b",
+      "title": "EDAOV-capped silver nanoparticles as dual colorimetric and turn-on fluorometric chemosensors for selective detection of Ni 2+ : analytical and biological applications.",
+      "url": "https://doi.org/10.1039/d6ra10445b",
+      "published": "2026-12-16",
+      "source": "RSC advances",
+      "kind": "Journals",
+      "doi": "10.1039/d6ra10445b",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Discovery methods"
+      ],
+      "methods": [
+        "Docking & screening"
+      ],
+      "relevance": 70,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.25665",
@@ -1134,7 +1546,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-17T05:53:54+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014084/v1",
@@ -1153,8 +1565,8 @@
         "Data & software"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/advs.79343",
@@ -1174,7 +1586,7 @@
       ],
       "relevance": 65,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-79823-9",
@@ -1193,7 +1605,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-16T23:04:03+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-79790-1",
@@ -1231,8 +1643,8 @@
         "Affinity & simulation"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c03209",
@@ -1251,7 +1663,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-16T23:04:03+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.7554/elife.111113",
@@ -1269,8 +1681,8 @@
         "Generative design"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-81127-x",
@@ -1289,7 +1701,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-16T23:04:03+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02418",
@@ -1308,7 +1720,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-16T23:04:03+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s13045-026-01881-9",
@@ -1326,8 +1738,8 @@
         "ADMET & properties"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://europepmc.org/article/PMC/PMC13871377",
@@ -1395,7 +1807,29 @@
       ],
       "relevance": 100,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1007/s40203-026-00819-w",
+      "title": "Structure-based modeling of carbamoyl pyridones identifies a multitarget lead against HIV-1 integrase and breast cancer targets.",
+      "url": "https://doi.org/10.1007/s40203-026-00819-w",
+      "published": "2026-12-15",
+      "source": "In silico pharmacology",
+      "kind": "Journals",
+      "doi": "10.1007/s40203-026-00819-w",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Docking & screening",
+        "Affinity & simulation",
+        "ADMET & properties",
+        "Synthesis planning"
+      ],
+      "relevance": 95,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11850058/v1",
@@ -1416,8 +1850,8 @@
         "Data & software"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.biochi.2026.12.011",
@@ -1439,7 +1873,7 @@
       ],
       "relevance": 95,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11635937/v1",
@@ -1460,8 +1894,8 @@
         "Data & software"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c03223",
@@ -1484,7 +1918,7 @@
       ],
       "relevance": 95,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.20944/preprints202612.1612.v1",
@@ -1506,7 +1940,7 @@
       ],
       "relevance": 95,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11858550/v1",
@@ -1526,8 +1960,8 @@
         "ADMET & properties"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.intimp.2026.117836",
@@ -1547,8 +1981,8 @@
         "Data & software"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s11255-026-05501-w",
@@ -1568,8 +2002,8 @@
         "Experimental discovery"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.14.774073",
@@ -1591,7 +2025,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.11.773432",
@@ -1612,7 +2046,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/satyajeet-byte/Androgen-Receptor-Ligand-Analysis",
@@ -1656,7 +2090,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c03272",
@@ -1676,7 +2110,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.09.772128",
@@ -1696,7 +2130,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.13.773687",
@@ -1716,8 +2150,8 @@
         "AI & machine learning"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.est.6c08292",
@@ -1736,8 +2170,8 @@
         "Experimental discovery"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15008225/v2",
@@ -1762,6 +2196,29 @@
       "last_seen": "2026-12-17T05:53:54+00:00"
     },
     {
+      "id": "https://github.com/LEEGIYEONG/CellRank-UQ-CellGemmaBaseReRanker",
+      "title": "LEEGIYEONG/CellRank-UQ-CellGemmaBaseReRanker",
+      "url": "https://github.com/LEEGIYEONG/CellRank-UQ-CellGemmaBaseReRanker",
+      "published": "2026-12-15",
+      "source": "GitHub",
+      "kind": "Code",
+      "doi": null,
+      "code_url": "https://github.com/LEEGIYEONG/CellRank-UQ-CellGemmaBaseReRanker",
+      "event": "New repository",
+      "stars": 0,
+      "collected_from": "github",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Cheminformatics",
+        "Data & software"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
       "id": "doi:10.1039/d6ra10778h",
       "title": "Beyond the tool: a LangGraph-based multi-agent system for molecular property prediction, structural optimization, and uncertainty quantification.",
       "url": "https://doi.org/10.1039/d6ra10778h",
@@ -1780,8 +2237,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/ofraMesseJ/SOD1-ALS-Dimer-Stabilizer-Lab",
@@ -1822,7 +2279,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1136/jitc-2026-015771",
@@ -1840,8 +2297,8 @@
         "Docking & screening"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://europepmc.org/article/PMC/PMC13869292",
@@ -1862,7 +2319,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.14.773785",
@@ -1881,7 +2338,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.12.773549",
@@ -1901,7 +2358,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acsami.6c19020",
@@ -1920,8 +2377,8 @@
         "AI & machine learning"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-81116-0",
@@ -1958,8 +2415,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s40164-026-00873-2",
@@ -1977,8 +2434,8 @@
         "AI & machine learning"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15014044/v1",
@@ -2020,7 +2477,7 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/MorS1337/casmi-2026",
@@ -2043,7 +2500,7 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acsnano.6c14783",
@@ -2062,18 +2519,18 @@
         "Generative design"
       ],
       "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02467",
-      "title": "Chameleonicity and Self-Aggregation as Early Determinants of Oral Bioavailability in PROTACs.",
+      "title": "Chameleonicity and Self-Aggregation as Early Determinants of Oral Bioavailability in PROTACs",
       "url": "https://doi.org/10.1021/acs.jmedchem.6c02467",
       "published": "2026-12-15",
-      "source": "Journal of medicinal chemistry",
+      "source": "Journal of Medicinal Chemistry",
       "kind": "Journals",
       "doi": "10.1021/acs.jmedchem.6c02467",
-      "collected_from": "epmc-modalities",
+      "collected_from": "jmedchem",
       "subjects": [
         "Other modalities"
       ],
@@ -2083,7 +2540,7 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1039/d6ra08683g",
@@ -2102,8 +2559,8 @@
         "Experimental discovery"
       ],
       "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/logidft/LogiDFT",
@@ -2125,7 +2582,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1080/13543776.2026.2778369",
@@ -2145,8 +2602,8 @@
         "Experimental discovery"
       ],
       "relevance": 70,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/EAnge1o/enveda-casmi-2026",
@@ -2187,7 +2644,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/cpt.70608",
@@ -2208,7 +2665,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.jbiotec.2026.12.004",
@@ -2227,8 +2684,8 @@
         "Experimental discovery"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1080/17568919.2026.2777450",
@@ -2247,8 +2704,8 @@
         "Experimental discovery"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41421-026-00942-0",
@@ -2266,8 +2723,8 @@
         "Affinity & simulation"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c03626",
@@ -2286,7 +2743,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1172/jci199604",
@@ -2305,11 +2762,35 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1590/0074-02760260138",
+      "title": "Integrating ML-QSAR and molecular docking for the discovery of potential anti-Trichomonas compounds within the Brazilian Natural Products DatabaseFIRST REVIEW ROUND - REVIEWERS' COMMENTSREVIEWERS' COMMENTS.",
+      "url": "https://doi.org/10.1590/0074-02760260138",
+      "published": "2026-12-14",
+      "source": "Memorias do Instituto Oswaldo Cruz",
+      "kind": "Journals",
+      "doi": "10.1590/0074-02760260138",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Docking & screening",
+        "Affinity & simulation",
+        "ADMET & properties",
+        "AI & machine learning",
+        "Data & software",
+        "Experimental discovery"
+      ],
+      "relevance": 100,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejps.2026.107748",
-      "title": "A Reliability-Aware Structure-to-Electrophysiology Framework for Proarrhythmic Risk Stratification in Early Drug Discovery.",
+      "title": "A reliability-aware structure-to-electrophysiology framework for proarrhythmic risk stratification in early drug discovery.",
       "url": "https://doi.org/10.1016/j.ejps.2026.107748",
       "published": "2026-12-14",
       "source": "European journal of pharmaceutical sciences : official journal of the European Federation for Pharmaceutical Sciences",
@@ -2328,7 +2809,7 @@
       ],
       "relevance": 100,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11865849/v1",
@@ -2349,8 +2830,30 @@
         "Experimental discovery"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.2174/0109298673511512261122070708",
+      "title": "Recent Advances in Receptor Pharmacology From Traditional Model to Biased GPCR Signaling, Agonists, Antagonists, and Their Biological Impact.",
+      "url": "https://doi.org/10.2174/0109298673511512261122070708",
+      "published": "2026-12-14",
+      "source": "Current medicinal chemistry",
+      "kind": "Journals",
+      "doi": "10.2174/0109298673511512261122070708",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Docking & screening",
+        "Affinity & simulation",
+        "AI & machine learning",
+        "Experimental discovery"
+      ],
+      "relevance": 95,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.jep.2026.122768",
@@ -2371,8 +2874,8 @@
         "Data & software"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.10.773103",
@@ -2393,8 +2896,8 @@
         "Experimental discovery"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1080/03639045.2026.2771936",
@@ -2415,8 +2918,8 @@
         "Data & software"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s10637-026-01645-9",
@@ -2436,8 +2939,8 @@
         "Data & software"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.tice.2026.104268",
@@ -2457,8 +2960,8 @@
         "Data & software"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119628",
@@ -2479,7 +2982,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1039/d6fo02313d",
@@ -2500,8 +3003,8 @@
         "Experimental discovery"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s13321-026-01353-9",
@@ -2522,7 +3025,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1039/d6md00898d",
@@ -2542,8 +3045,8 @@
         "Experimental discovery"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/Membrsltd/forge",
@@ -2567,7 +3070,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-80093-8",
@@ -2606,8 +3109,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.biopha.2026.120117",
@@ -2626,8 +3129,8 @@
         "Affinity & simulation"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/DrugToxAgent/DrugToxAgent",
@@ -2650,7 +3153,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119619",
@@ -2670,7 +3173,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.22248",
@@ -2689,8 +3192,8 @@
         "Synthesis planning"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1080/10255842.2026.2767657",
@@ -2710,8 +3213,8 @@
         "Experimental discovery"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv-2025-t1gtk/v7",
@@ -2751,8 +3254,28 @@
         "Experimental discovery"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.2174/0115680096495750260828070417",
+      "title": "Artificial Intelligence and Machine Learning in Drug-Resistant Breast Cancer Management: A Systematic Review.",
+      "url": "https://doi.org/10.2174/0115680096495750260828070417",
+      "published": "2026-12-14",
+      "source": "Current cancer drug targets",
+      "kind": "Journals",
+      "doi": "10.2174/0115680096495750260828070417",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Discovery methods"
+      ],
+      "methods": [
+        "AI & machine learning",
+        "Data & software"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/adhm.72134",
@@ -2771,8 +3294,8 @@
         "AI & machine learning"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.10.771778",
@@ -2790,8 +3313,8 @@
         "Generative design"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1039/d6ra09428g",
@@ -2810,17 +3333,17 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c03104",
-      "title": "Targeting the ACSL Family to Rewire Lipid Metabolism: Precision-Targeting Medicinal Chemistry and Therapeutic Opportunities.",
+      "title": "Targeting the ACSL Family to Rewire Lipid Metabolism: Precision-Targeting Medicinal Chemistry and Therapeutic Opportunities",
       "url": "https://doi.org/10.1021/acs.jmedchem.6c03104",
       "published": "2026-12-14",
-      "source": "Journal of medicinal chemistry",
+      "source": "Journal of Medicinal Chemistry",
       "kind": "Journals",
       "doi": "10.1021/acs.jmedchem.6c03104",
-      "collected_from": "epmc-modalities",
+      "collected_from": "jmedchem",
       "subjects": [
         "Small molecules",
         "Target discovery",
@@ -2831,7 +3354,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-14T06:27:06+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1155/adpp/1286361",
@@ -2851,7 +3374,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jafc.6c11118",
@@ -2871,8 +3394,8 @@
         "Experimental discovery"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1080/14712598.2026.2776959",
@@ -2890,8 +3413,8 @@
         "Experimental discovery"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s10528-026-11457-4",
@@ -2911,8 +3434,8 @@
         "Experimental discovery"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119591",
@@ -2932,11 +3455,11 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.critrevonc.2026.105776",
-      "title": "Aptamers Meet Targeted Protein Degradation: Emerging Strategies for Lung Cancer.",
+      "title": "Aptamers meet targeted protein degradation: Emerging strategies for lung cancer.",
       "url": "https://doi.org/10.1016/j.critrevonc.2026.105776",
       "published": "2026-12-14",
       "source": "Critical reviews in oncology/hematology",
@@ -2952,8 +3475,8 @@
         "ADMET & properties"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/mellomateus/qsar-pipeline",
@@ -2976,7 +3499,7 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.11.773404",
@@ -2996,7 +3519,27 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.64898/2026.12.11.773289",
+      "title": "Comparison of physics-based and machine-learned predictors for conformational biasing mutations in MAD2",
+      "url": "https://doi.org/10.64898/2026.12.11.773289",
+      "published": "2026-12-14",
+      "source": "Europe PMC",
+      "kind": "Preprints",
+      "doi": "10.64898/2026.12.11.773289",
+      "collected_from": "epmc-biologics",
+      "subjects": [
+        "Protein design"
+      ],
+      "methods": [
+        "Affinity & simulation",
+        "Generative design"
+      ],
+      "relevance": 75,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.11.773057",
@@ -3015,8 +3558,8 @@
         "Data & software"
       ],
       "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.humimm.2026.112148",
@@ -3035,8 +3578,8 @@
         "Experimental discovery"
       ],
       "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1039/d6nr03038f",
@@ -3055,8 +3598,8 @@
         "Affinity & simulation"
       ],
       "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s11671-026-05094-4",
@@ -3077,7 +3620,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c04180",
@@ -3096,7 +3639,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c03318",
@@ -3117,7 +3660,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s40164-026-00871-4",
@@ -3136,8 +3679,8 @@
         "Experimental discovery"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.3343/alm.2026.0474",
@@ -3156,8 +3699,8 @@
         "Generative design"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02960",
@@ -3177,7 +3720,7 @@
       ],
       "relevance": 65,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/adhm.72130",
@@ -3197,8 +3740,8 @@
         "Experimental discovery"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c00651",
@@ -3218,7 +3761,26 @@
       ],
       "relevance": 65,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.2174/011574888x527711261205101850",
+      "title": "Stem Cells in Myocardial Infarction and Ischemic Stroke: From Biological Mechanisms to Tissue Engineering and Clinical Translation.",
+      "url": "https://doi.org/10.2174/011574888x527711261205101850",
+      "published": "2026-12-14",
+      "source": "Current stem cell research & therapy",
+      "kind": "Journals",
+      "doi": "10.2174/011574888x527711261205101850",
+      "collected_from": "epmc-modalities",
+      "subjects": [
+        "Discovery methods"
+      ],
+      "methods": [
+        "Generative design"
+      ],
+      "relevance": 60,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-80178-4",
@@ -3331,8 +3893,8 @@
         "Experimental discovery"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.critrevonc.2026.105775",
@@ -3351,7 +3913,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s11030-026-11813-x",
@@ -3372,12 +3934,12 @@
         "AI & machine learning"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.brainresbull.2026.112266",
-      "title": "Identification of Immune-Inflammation Related Genes in Epilepsy via Transcriptomic Analysis and Experimental Validation.",
+      "title": "Identification of immune-inflammation related genes in epilepsy via transcriptomic analysis and experimental validation.",
       "url": "https://doi.org/10.1016/j.brainresbull.2026.112266",
       "published": "2026-12-13",
       "source": "Brain research bulletin",
@@ -3394,8 +3956,8 @@
         "Experimental discovery"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s11030-026-11814-w",
@@ -3416,8 +3978,8 @@
         "Experimental discovery"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/noahnoah0713/time-split-calibration",
@@ -3441,7 +4003,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013851/v1",
@@ -3480,8 +4042,8 @@
         "Experimental discovery"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/AdhishMazumder/SMILESCleaner",
@@ -3504,7 +4066,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-13T13:29:28+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/AdhishMazumder/MolDescriptor",
@@ -3527,7 +4089,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-13T13:29:28+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/AdhishMazumder/ChemCluster",
@@ -3550,7 +4112,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-13T13:29:28+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/advs.79210",
@@ -3570,7 +4132,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/seren-aitchison/herg-conformal-prediction-under-shift",
@@ -3594,7 +4156,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-14T06:27:06+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://thisweekincheminformatics.substack.com/p/fifty-one",
@@ -3635,8 +4197,8 @@
         "Synthesis planning"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c03110",
@@ -3657,7 +4219,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-14T06:27:06+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/advs.79206",
@@ -3675,8 +4237,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s40035-026-00609-6",
@@ -3694,8 +4256,8 @@
         "Generative design"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s13321-026-01358-4",
@@ -3716,7 +4278,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/zogentry/snapdraw",
@@ -3739,7 +4301,7 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-14T06:27:06+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://macinchem.org/2026/12/13/chemfp-5-2-released",
@@ -3758,7 +4320,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-14T06:27:06+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s44274-026-01281-3",
@@ -3776,8 +4338,8 @@
         "ADMET & properties"
       ],
       "relevance": 70,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s13045-026-01879-3",
@@ -3795,8 +4357,8 @@
         "Data & software"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/advs.79337",
@@ -3815,8 +4377,8 @@
         "Experimental discovery"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.bioorg.2026.110910",
@@ -3837,8 +4399,8 @@
         "Experimental discovery"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.colsurfb.2026.116413",
@@ -3859,8 +4421,8 @@
         "Experimental discovery"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s11262-026-02297-w",
@@ -3880,8 +4442,8 @@
         "ADMET & properties"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.jep.2026.122785",
@@ -3901,8 +4463,8 @@
         "Data & software"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.19752",
@@ -3923,7 +4485,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-15T05:10:51+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.jare.2026.12.011",
@@ -3942,8 +4504,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1080/19420862.2026.2775241",
@@ -3964,7 +4526,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1177/10915818261494578",
@@ -3983,8 +4545,8 @@
         "AI & machine learning"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/gradient-1024/MolDuet",
@@ -4006,7 +4568,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-11-29T13:25:12+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/doujiaozh/OncoCure",
@@ -4028,7 +4590,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.09.772751",
@@ -4047,8 +4609,8 @@
         "ADMET & properties"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1080/19420862.2026.2773817",
@@ -4070,8 +4632,8 @@
         "Experimental discovery"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/Moscenk/Carbene",
@@ -4093,7 +4655,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.compbiolchem.2026.109655",
@@ -4112,7 +4674,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02552",
@@ -4132,7 +4694,7 @@
       ],
       "relevance": 65,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.10.773015",
@@ -4151,8 +4713,8 @@
         "Experimental discovery"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-79318-7",
@@ -4209,7 +4771,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c01906",
@@ -4228,7 +4790,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s00449-026-03477-6",
@@ -4246,8 +4808,31 @@
         "Experimental discovery"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.1016/j.jmgm.2026.109674",
+      "title": "Generating acetylcholinesterase potential inhibitors through foundational models integration.",
+      "url": "https://doi.org/10.1016/j.jmgm.2026.109674",
+      "published": "2026-12-11",
+      "source": "Journal of molecular graphics & modelling",
+      "kind": "Journals",
+      "doi": "10.1016/j.jmgm.2026.109674",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Cheminformatics",
+        "Docking & screening",
+        "Affinity & simulation",
+        "Generative design",
+        "Data & software"
+      ],
+      "relevance": 100,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/Tyinxing/AI-Drug-Activity-Prediction",
@@ -4272,7 +4857,7 @@
       ],
       "relevance": 95,
       "first_seen": "2026-12-11T10:16:15+00:00",
-      "last_seen": "2026-12-14T06:27:06+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c04163",
@@ -4294,7 +4879,7 @@
       ],
       "relevance": 95,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ijpharm.2026.127778",
@@ -4315,8 +4900,8 @@
         "Experimental discovery"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c03319",
@@ -4338,7 +4923,29 @@
       ],
       "relevance": 95,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.2174/0113816128526870261130180640",
+      "title": "Data Mining and Experimental Validation Identify Quercetin as a Therapeutic Agent for Aplastic Anemia.",
+      "url": "https://doi.org/10.2174/0113816128526870261130180640",
+      "published": "2026-12-11",
+      "source": "Current pharmaceutical design",
+      "kind": "Journals",
+      "doi": "10.2174/0113816128526870261130180640",
+      "collected_from": "epmc-chem",
+      "subjects": [
+        "Small molecules"
+      ],
+      "methods": [
+        "Docking & screening",
+        "Affinity & simulation",
+        "Data & software",
+        "Experimental discovery"
+      ],
+      "relevance": 95,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1080/17460913.2026.2777091",
@@ -4359,8 +4966,8 @@
         "Experimental discovery"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c02581",
@@ -4381,7 +4988,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jafc.6c08663",
@@ -4401,8 +5008,8 @@
         "ADMET & properties"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119617",
@@ -4423,7 +5030,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11868177/v1",
@@ -4443,8 +5050,8 @@
         "Data & software"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.phymed.2026.159026",
@@ -4464,8 +5071,8 @@
         "Experimental discovery"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/czh2005/Cyc-GBE",
@@ -4489,7 +5096,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s10822-026-00997-x",
@@ -4509,7 +5116,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1371/journal.pone.0364337",
@@ -4528,8 +5135,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.molpharmaceut.6c01398",
@@ -4548,8 +5155,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.17861",
@@ -4568,8 +5175,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jafc.6c09349",
@@ -4591,7 +5198,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119616",
@@ -4612,17 +5219,17 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02661",
-      "title": "Targeted Degradation of Oncogenic β-Catenin Protein by Quinone Methide-Stabilized Peptide Degrons.",
+      "title": "Targeted Degradation of Oncogenic β-Catenin Protein by Quinone Methide-Stabilized Peptide Degrons",
       "url": "https://doi.org/10.1021/acs.jmedchem.6c02661",
       "published": "2026-12-11",
-      "source": "Journal of medicinal chemistry",
+      "source": "Journal of Medicinal Chemistry",
       "kind": "Journals",
       "doi": "10.1021/acs.jmedchem.6c02661",
-      "collected_from": "epmc-biologics",
+      "collected_from": "jmedchem",
       "subjects": [
         "Peptides",
         "Target discovery"
@@ -4632,7 +5239,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-11T10:16:15+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02998",
@@ -4652,7 +5259,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c01747",
@@ -4671,7 +5278,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.drudis.2026.104874",
@@ -4690,7 +5297,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1039/d6ra05757h",
@@ -4709,7 +5316,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-14T06:27:06+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.jconrel.2026.115633",
@@ -4727,8 +5334,8 @@
         "ADMET & properties"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/jacs.6c19728",
@@ -4747,7 +5354,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.07.771828",
@@ -4767,7 +5374,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-14T06:27:06+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ppl.2026.12.001",
@@ -4787,8 +5394,8 @@
         "Experimental discovery"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.18048",
@@ -4809,7 +5416,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-14T06:27:06+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.09.772784",
@@ -4827,8 +5434,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-80286-1",
@@ -4849,7 +5456,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.biortech.2026.136483",
@@ -4869,7 +5476,7 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.08.772400",
@@ -4888,8 +5495,8 @@
         "Data & software"
       ],
       "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/RaphDeAnalyst/homo-lumo-gap-enrichment",
@@ -4912,7 +5519,7 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-11T10:16:15+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://chembl.blogspot.com/2026/12/the-new-chemical-biology-resources.html",
@@ -4931,7 +5538,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-11T10:16:15+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s11671-026-05082-8",
@@ -4949,8 +5556,8 @@
         "Docking & screening"
       ],
       "relevance": 70,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.foodchem.2026.152273",
@@ -4968,8 +5575,8 @@
         "Docking & screening"
       ],
       "relevance": 70,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-80115-5",
@@ -5008,8 +5615,8 @@
         "Data & software"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/suriyaprakash-bio/BioScreen-Sentinel",
@@ -5031,7 +5638,29 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "https://github.com/fahimjahingir-arch/antibody-affinity-benchmark",
+      "title": "fahimjahingir-arch/antibody-affinity-benchmark",
+      "url": "https://github.com/fahimjahingir-arch/antibody-affinity-benchmark",
+      "published": "2026-12-11",
+      "source": "GitHub",
+      "kind": "Code",
+      "doi": null,
+      "code_url": "https://github.com/fahimjahingir-arch/antibody-affinity-benchmark",
+      "event": "New repository",
+      "stars": 0,
+      "collected_from": "github",
+      "subjects": [
+        "Antibodies"
+      ],
+      "methods": [
+        "Data & software"
+      ],
+      "relevance": 60,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02970",
@@ -5051,7 +5680,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.biopha.2026.120092",
@@ -5071,7 +5700,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s42004-026-02286-y",
@@ -5111,7 +5740,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1080/03007995.2026.2774527",
@@ -5130,7 +5759,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013819/v1",
@@ -5168,8 +5797,8 @@
         "ADMET & properties"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-80211-6",
@@ -5216,8 +5845,8 @@
         "Experimental discovery"
       ],
       "relevance": 100,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s40203-026-00810-5",
@@ -5263,52 +5892,8 @@
         "AI & machine learning"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
-      "id": "doi:10.2174/0115734099547994260913195342",
-      "title": "L-carnosine as a Potential Anti-inflammatory Agent: Computational Investigation of HRH4 and Experimental Evaluation of COX-2 and LOX Inhibition.",
-      "url": "https://doi.org/10.2174/0115734099547994260913195342",
-      "published": "2026-12-10",
-      "source": "Current computer-aided drug design",
-      "kind": "Journals",
-      "doi": "10.2174/0115734099547994260913195342",
-      "collected_from": "epmc-chem",
-      "subjects": [
-        "Small molecules"
-      ],
-      "methods": [
-        "Docking & screening",
-        "Affinity & simulation",
-        "ADMET & properties",
-        "Experimental discovery"
-      ],
-      "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
-      "id": "doi:10.2147/jir.s626354",
-      "title": "Biomarkers Associated with Cell-Invasion-Induced Death in Ulcerative Colitis Identified Based on Transcriptome Data and Experimental Validation.",
-      "url": "https://doi.org/10.2147/jir.s626354",
-      "published": "2026-12-10",
-      "source": "Journal of inflammation research",
-      "kind": "Journals",
-      "doi": "10.2147/jir.s626354",
-      "collected_from": "epmc-chem",
-      "subjects": [
-        "Small molecules"
-      ],
-      "methods": [
-        "Docking & screening",
-        "AI & machine learning",
-        "Data & software",
-        "Experimental discovery"
-      ],
-      "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c01332",
@@ -5330,28 +5915,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-11T10:16:15+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
-    },
-    {
-      "id": "doi:10.2174/0115734064536949261201050407",
-      "title": "Ligand-Based Design of Novel N-bis-substituted Coumarin Derivatives: Integrating Synthesis, DFT Insights, Molecular Docking, In Silico Antibacterial Evaluation, and ADMET Prediction.",
-      "url": "https://doi.org/10.2174/0115734064536949261201050407",
-      "published": "2026-12-10",
-      "source": "Medicinal chemistry (Shariqah (United Arab Emirates))",
-      "kind": "Journals",
-      "doi": "10.2174/0115734064536949261201050407",
-      "collected_from": "epmc-chem",
-      "subjects": [
-        "Small molecules"
-      ],
-      "methods": [
-        "Docking & screening",
-        "Affinity & simulation",
-        "ADMET & properties"
-      ],
-      "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013737/v1",
@@ -5415,7 +5979,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119608",
@@ -5432,26 +5996,6 @@
       "methods": [
         "Docking & screening",
         "Generative design"
-      ],
-      "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
-      "id": "doi:10.2174/0115701638516743261204093721",
-      "title": "Systematic Review of Artificial Intelligence and Machine Learning in Network Pharmacology and Natural Products Drug Discovery Technologies.",
-      "url": "https://doi.org/10.2174/0115701638516743261204093721",
-      "published": "2026-12-10",
-      "source": "Current drug discovery technologies",
-      "kind": "Journals",
-      "doi": "10.2174/0115701638516743261204093721",
-      "collected_from": "epmc-chem",
-      "subjects": [
-        "Discovery methods"
-      ],
-      "methods": [
-        "AI & machine learning",
-        "Data & software"
       ],
       "relevance": 85,
       "first_seen": "2026-12-17T20:35:01+00:00",
@@ -5475,8 +6019,8 @@
         "Experimental discovery"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c04161",
@@ -5496,7 +6040,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-11T10:16:15+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.jmgm.2026.109658",
@@ -5519,26 +6063,6 @@
       "last_seen": "2026-12-16T15:24:47+00:00"
     },
     {
-      "id": "doi:10.2174/0113816128549074260915044417",
-      "title": "Integrative Approaches to Uncover the Mechanisms of Modified Guizhi Fuling Formula against Benign Prostatic Hyperplasia: Untargeted and Targeted Metabolomics, Network Pharmacology and Experimental Validation.",
-      "url": "https://doi.org/10.2174/0113816128549074260915044417",
-      "published": "2026-12-10",
-      "source": "Current pharmaceutical design",
-      "kind": "Journals",
-      "doi": "10.2174/0113816128549074260915044417",
-      "collected_from": "epmc-chem",
-      "subjects": [
-        "Small molecules"
-      ],
-      "methods": [
-        "Docking & screening",
-        "Experimental discovery"
-      ],
-      "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
       "id": "doi:10.1016/j.ejmech.2026.119589",
       "title": "Bioorthogonally tunable PROTACs based on a novel Tz-CRBN ligand via ligation-to-scavenging strategy.",
       "url": "https://doi.org/10.1016/j.ejmech.2026.119589",
@@ -5557,7 +6081,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/mohamedtalaat-gif/dlvo-curve",
@@ -5579,7 +6103,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-10T19:43:43+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1530/joe-26-0184",
@@ -5597,8 +6121,8 @@
         "Generative design"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.biocel.2026.107092",
@@ -5617,8 +6141,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.drudis.2026.104871",
@@ -5657,7 +6181,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.17203",
@@ -5677,27 +6201,8 @@
         "Data & software"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
-      "id": "doi:10.1016/j.phymed.2026.159021",
-      "title": "Integrated spatiotemporal profiling of Huangqi Jianzhong Tang constituents modulating bile acids in chronic atrophic gastritis rats.",
-      "url": "https://doi.org/10.1016/j.phymed.2026.159021",
-      "published": "2026-12-10",
-      "source": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
-      "kind": "Journals",
-      "doi": "10.1016/j.phymed.2026.159021",
-      "collected_from": "epmc-chem",
-      "subjects": [
-        "Small molecules"
-      ],
-      "methods": [
-        "Docking & screening"
-      ],
-      "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119610",
@@ -5734,8 +6239,8 @@
         "Data & software"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c02369",
@@ -5754,7 +6259,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-10T19:43:43+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/jacs.6c14586",
@@ -5797,7 +6302,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41587-026-03420-w",
@@ -5834,8 +6339,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1093/protein/gzag037",
@@ -5854,8 +6359,8 @@
         "AI & machine learning"
       ],
       "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013510/v2",
@@ -5914,7 +6419,7 @@
       ],
       "relevance": 65,
       "first_seen": "2026-12-10T19:43:43+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.2147/pgpm.s637734",
@@ -5933,8 +6438,8 @@
         "Experimental discovery"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/scalingx666-ai/disease-target-drug-db",
@@ -5956,7 +6461,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-10T19:43:43+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-80050-5",
@@ -5993,8 +6498,8 @@
         "ADMET & properties"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c04065",
@@ -6014,26 +6519,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-10T19:43:43+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
-      "id": "doi:10.2174/0115701638521641261204054718",
-      "title": "Critical Review on Cajanus cajan (Linn.) Millspaugh: Botanical Description, Phytochemical Constituents, Nutritional Compositions and Pharmacological Properties.",
-      "url": "https://doi.org/10.2174/0115701638521641261204054718",
-      "published": "2026-12-10",
-      "source": "Current drug discovery technologies",
-      "kind": "Journals",
-      "doi": "10.2174/0115701638521641261204054718",
-      "collected_from": "epmc-chem",
-      "subjects": [
-        "Small molecules"
-      ],
-      "methods": [
-        "Data & software"
-      ],
-      "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c01971",
@@ -6052,7 +6538,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/adhm.72084",
@@ -6070,8 +6556,8 @@
         "Generative design"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.07.771309",
@@ -6093,8 +6579,8 @@
         "Data & software"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.15018",
@@ -6117,7 +6603,7 @@
       ],
       "relevance": 95,
       "first_seen": "2026-12-10T19:43:43+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c03271",
@@ -6139,7 +6625,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-09T11:25:24+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15009171/v3",
@@ -6201,7 +6687,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c02627",
@@ -6223,7 +6709,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41592-026-03376-4",
@@ -6263,7 +6749,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.05.771650",
@@ -6282,8 +6768,8 @@
         "AI & machine learning"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.14272",
@@ -6302,8 +6788,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.06.771718",
@@ -6343,8 +6829,8 @@
         "AI & machine learning"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013677/v1",
@@ -6385,7 +6871,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/Solagene/Solagene",
@@ -6407,28 +6893,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.14519",
-      "title": "LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation",
-      "url": "https://arxiv.org/abs/2612.14519v1",
-      "published": "2026-12-09",
-      "source": "arXiv",
-      "kind": "Preprints",
-      "doi": null,
-      "collected_from": "arxiv",
-      "subjects": [
-        "Small molecules"
-      ],
-      "methods": [
-        "Cheminformatics",
-        "Generative design",
-        "Data & software"
-      ],
-      "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/jacs.6c23398",
@@ -6469,7 +6934,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1080/09205063.2026.2768946",
@@ -6531,7 +6996,7 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-10T19:43:43+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.2174/0115665232526037261124080819",
@@ -6552,7 +7017,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.08.772309",
@@ -6592,8 +7057,8 @@
         "Generative design"
       ],
       "relevance": 70,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.bbrc.2026.154952",
@@ -6613,8 +7078,8 @@
         "Experimental discovery"
       ],
       "relevance": 70,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.nbt.2026.12.001",
@@ -6634,7 +7099,7 @@
       ],
       "relevance": 65,
       "first_seen": "2026-12-10T19:43:43+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s12015-026-11266-7",
@@ -6654,7 +7119,7 @@
       ],
       "relevance": 65,
       "first_seen": "2026-12-10T19:43:43+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ebiom.2026.106593",
@@ -6673,8 +7138,8 @@
         "AI & machine learning"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/di-omics/autonomous-lab-instruments",
@@ -6686,7 +7151,7 @@
       "doi": null,
       "code_url": "https://github.com/di-omics/autonomous-lab-instruments",
       "event": "New repository",
-      "stars": 51,
+      "stars": 52,
       "collected_from": "github",
       "subjects": [
         "Discovery methods"
@@ -6696,7 +7161,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-80084-9",
@@ -6733,8 +7198,8 @@
         "Data & software"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.drudis.2026.104873",
@@ -6773,8 +7238,8 @@
         "AI & machine learning"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s12021-026-09839-5",
@@ -6811,8 +7276,8 @@
         "ADMET & properties"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ijpharm.2026.127768",
@@ -6869,7 +7334,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.07.772115",
@@ -6888,8 +7353,8 @@
         "Experimental discovery"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013541/v1",
@@ -6937,8 +7402,8 @@
         "Experimental discovery"
       ],
       "relevance": 100,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/dkokoska/mollab",
@@ -6963,7 +7428,7 @@
       ],
       "relevance": 95,
       "first_seen": "2026-12-09T11:25:24+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.06918",
@@ -6984,7 +7449,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-07T08:15:43+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.04.771381",
@@ -7007,8 +7472,8 @@
         "Data & software"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.03.771211",
@@ -7027,8 +7492,8 @@
         "Generative design"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.biortech.2026.136440",
@@ -7070,8 +7535,8 @@
         "Experimental discovery"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.yrtph.2026.106312",
@@ -7111,7 +7576,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-08T23:34:42+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s43556-026-00678-z",
@@ -7130,8 +7595,8 @@
         "Generative design"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.14017",
@@ -7150,7 +7615,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.bbrc.2026.155017",
@@ -7170,7 +7635,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/anie.3752284",
@@ -7208,7 +7673,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-08T23:34:42+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.15597",
@@ -7227,8 +7692,8 @@
         "Generative design"
       ],
       "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.11.29.770055",
@@ -7247,8 +7712,8 @@
         "Data & software"
       ],
       "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/advs.79091",
@@ -7288,7 +7753,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-08T23:34:42+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41598-026-82219-w",
@@ -7326,7 +7791,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-08T23:34:42+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jnatprod.6c01137",
@@ -7346,7 +7811,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119602",
@@ -7370,7 +7835,7 @@
       ],
       "relevance": 100,
       "first_seen": "2026-12-13T00:09:18+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.11198",
@@ -7391,8 +7856,8 @@
         "AI & machine learning"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1371/journal.pone.0364055",
@@ -7438,7 +7903,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-08T10:56:32+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.10898",
@@ -7459,7 +7924,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-08T10:56:32+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11979090/v1",
@@ -7502,7 +7967,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-07T21:57:32+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/TheResearchProfessor/pharmtrace",
@@ -7525,7 +7990,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-07T21:57:32+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1111/pce.71111",
@@ -7544,8 +8009,8 @@
         "Experimental discovery"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c02906",
@@ -7565,7 +8030,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-07T21:57:32+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acschembio.6c00519",
@@ -7604,8 +8069,8 @@
         "Generative design"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.04.768813",
@@ -7624,8 +8089,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://iwatobipen.wordpress.com/2026/12/07/useful-note-of-new-feature-of-rdkit-rdkit-cheminformatics",
@@ -7646,7 +8111,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-07T21:57:32+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.redox.2026.104517",
@@ -7666,7 +8131,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/jacs.6c17874",
@@ -7704,7 +8169,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-07T21:57:32+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.03.771159",
@@ -7723,8 +8188,8 @@
         "Affinity & simulation"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.10833",
@@ -7744,8 +8209,8 @@
         "Synthesis planning"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.05134",
@@ -7786,7 +8251,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-08T23:34:42+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.3390/molecules31234510",
@@ -7806,8 +8271,8 @@
         "Experimental discovery"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119605",
@@ -7828,7 +8293,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-12T05:52:59+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1111/nph.71772",
@@ -7849,8 +8314,8 @@
         "Data & software"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1080/14796694.2026.2775535",
@@ -7868,8 +8333,8 @@
         "ADMET & properties"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-79917-4",
@@ -7933,13 +8398,13 @@
     },
     {
       "id": "doi:10.1038/s41592-026-03340-2",
-      "title": "De novo design of RNA and nucleoprotein complexes",
+      "title": "De novo design of RNA and nucleoprotein complexes.",
       "url": "https://doi.org/10.1038/s41592-026-03340-2",
       "published": "2026-12-07",
-      "source": "Nature Methods",
+      "source": "Nature methods",
       "kind": "Journals",
       "doi": "10.1038/s41592-026-03340-2",
-      "collected_from": "nature-methods",
+      "collected_from": "epmc-biologics",
       "subjects": [
         "Protein design"
       ],
@@ -7949,7 +8414,7 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-07T21:57:32+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.07.771801",
@@ -7971,8 +8436,8 @@
         "Data & software"
       ],
       "relevance": 70,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://thisweekincheminformatics.substack.com/p/fifty",
@@ -8029,8 +8494,8 @@
         "Data & software"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02065",
@@ -8050,7 +8515,7 @@
       ],
       "relevance": 65,
       "first_seen": "2026-12-07T21:57:32+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s13023-026-04724-5",
@@ -8070,7 +8535,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-08T23:34:42+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s13321-026-01347-7",
@@ -8089,7 +8554,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-08T10:56:32+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02973",
@@ -8108,7 +8573,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-07T21:57:32+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41598-026-69915-3",
@@ -8149,8 +8614,8 @@
         "Experimental discovery"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s11030-026-11799-6",
@@ -8195,7 +8660,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-16T03:44:37+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/hentablihamza/learn-dna-encoded-libraries",
@@ -8218,7 +8683,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-06T13:31:31+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s13321-026-01354-8",
@@ -8239,7 +8704,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-06T22:47:36+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.intimp.2026.117790",
@@ -8258,8 +8723,8 @@
         "Generative design"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/wadud-abbasi/chemdraw-knowledge-mcp",
@@ -8282,7 +8747,7 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-06T13:31:31+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-80023-8",
@@ -8301,7 +8766,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-06T22:47:36+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/rayliulhr/dsf-thermal-shift-analysis",
@@ -8361,8 +8826,8 @@
         "AI & machine learning"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/Eslin1404/eslin-proteoforge-ai",
@@ -8388,7 +8853,7 @@
       ],
       "relevance": 100,
       "first_seen": "2026-12-05T17:14:16+00:00",
-      "last_seen": "2026-12-13T13:29:28+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119572",
@@ -8435,7 +8900,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-05T17:14:16+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/prottoy18-hub/assaylens",
@@ -8459,7 +8924,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-07T21:57:32+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/btbkhaled/molecular-intelligence-platform",
@@ -8483,7 +8948,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-05T07:48:20+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c02464",
@@ -8504,7 +8969,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-05T07:48:20+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/ytworks/spolia",
@@ -8547,7 +9012,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-06T13:31:31+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.jep.2026.122737",
@@ -8567,8 +9032,8 @@
         "Experimental discovery"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02760",
@@ -8588,7 +9053,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-06T01:41:35+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ecoenv.2026.121145",
@@ -8650,7 +9115,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-16T15:24:47+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02197",
@@ -8670,7 +9135,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-05T17:14:16+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c03043",
@@ -8689,7 +9154,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-05T17:14:16+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/JimmyChen-chem/JChemDraft",
@@ -8712,7 +9177,7 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-06T13:31:31+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.isci.2026.118427",
@@ -8732,8 +9197,8 @@
         "Generative design"
       ],
       "relevance": 70,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.3390/biology15232273",
@@ -8752,8 +9217,8 @@
         "Experimental discovery"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/mco2.71195",
@@ -8771,8 +9236,8 @@
         "Experimental discovery"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1080/2162402x.2026.2770965",
@@ -8812,7 +9277,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-05T17:14:16+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-78737-w",
@@ -8879,8 +9344,8 @@
         "Experimental discovery"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s12859-026-06719-2",
@@ -8902,7 +9367,7 @@
       ],
       "relevance": 95,
       "first_seen": "2026-12-05T17:14:16+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013332/v1",
@@ -8964,8 +9429,8 @@
         "Experimental discovery"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.micres.2026.128869",
@@ -8985,8 +9450,8 @@
         "AI & machine learning"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02167",
@@ -9008,7 +9473,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-04T23:16:03+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s10822-026-00989-x",
@@ -9049,8 +9514,8 @@
         "Experimental discovery"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013344/v1",
@@ -9090,8 +9555,8 @@
         "Generative design"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2612.07777",
@@ -9111,8 +9576,8 @@
         "Generative design"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.vetpar.2026.111010",
@@ -9132,8 +9597,8 @@
         "Experimental discovery"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s10822-026-00990-4",
@@ -9194,7 +9659,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-08T10:56:32+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c02836",
@@ -9215,7 +9680,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-04T13:53:14+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/shamsaraj/PocketScape",
@@ -9237,7 +9702,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-06T01:41:35+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/hwfengcs/HerbAgent",
@@ -9259,7 +9724,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-04T13:53:14+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41467-026-79144-x",
@@ -9297,8 +9762,8 @@
         "Experimental discovery"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c03483",
@@ -9317,7 +9782,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-04T23:16:03+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119604",
@@ -9357,8 +9822,8 @@
         "ADMET & properties"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.biomaterials.2026.124823",
@@ -9395,8 +9860,8 @@
         "Data & software"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.3390/ijms272311031",
@@ -9414,8 +9879,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/Twilight-0419/mechweave",
@@ -9438,7 +9903,7 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-08T10:56:32+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://europepmc.org/article/PMC/PMC13832339",
@@ -9515,7 +9980,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-07T08:15:43+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41589-026-02381-0",
@@ -9534,7 +9999,7 @@
       ],
       "relevance": 70,
       "first_seen": "2026-12-04T13:53:14+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c03117",
@@ -9555,7 +10020,7 @@
       ],
       "relevance": 65,
       "first_seen": "2026-12-04T23:16:03+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/neeldas44/MD-Analysis-Suite",
@@ -9577,7 +10042,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-04T23:16:03+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/ghchinoy/cellgemma",
@@ -9599,7 +10064,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-04T23:16:03+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013362/v1",
@@ -9656,7 +10121,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-04T23:16:03+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1186/s40164-026-00860-7",
@@ -9695,7 +10160,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-05T17:14:16+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s41592-026-03329-x",
@@ -9771,7 +10236,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-04T23:16:03+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c01468",
@@ -9790,7 +10255,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-04T23:16:03+00:00",
-      "last_seen": "2026-12-17T05:53:54+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013298/v1",
@@ -9933,8 +10398,8 @@
         "Data & software"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.jmgm.2026.109675",
@@ -9976,7 +10441,7 @@
       ],
       "relevance": 90,
       "first_seen": "2026-12-05T17:14:16+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.intimp.2026.117784",
@@ -9996,8 +10461,8 @@
         "Experimental discovery"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c02483",
@@ -10130,7 +10595,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-05T07:48:20+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.drudis.2026.104866",
@@ -10169,8 +10634,8 @@
         "AI & machine learning"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02645",
@@ -10252,8 +10717,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.phytochem.2026.115154",
@@ -10273,8 +10738,8 @@
         "Experimental discovery"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.3390/ijms272310964",
@@ -10293,8 +10758,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.7717/peerj.21923",
@@ -10313,28 +10778,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
-      "id": "doi:10.1021/acssensors.6c03125",
-      "title": "FastHisto: A Fast Blockface Fluorescence Imaging and Atlas-Guided Quantification Pipeline for Far-Red E2-Crimson Expression in Mouse Brain.",
-      "url": "https://doi.org/10.1021/acssensors.6c03125",
-      "published": "2026-12-03",
-      "source": "ACS sensors",
-      "kind": "Journals",
-      "doi": "10.1021/acssensors.6c03125",
-      "collected_from": "epmc-biologics",
-      "subjects": [
-        "Target discovery"
-      ],
-      "methods": [
-        "Data & software",
-        "Experimental discovery"
-      ],
-      "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c02828",
@@ -10421,25 +10866,6 @@
       "last_seen": "2026-12-17T05:53:54+00:00"
     },
     {
-      "id": "doi:10.1002/advs.79120",
-      "title": "Rotaxane-Shielded PROTACs (RotaTACs) Enable Topological Gating of Targeted Protein Degradation.",
-      "url": "https://doi.org/10.1002/advs.79120",
-      "published": "2026-12-03",
-      "source": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-      "kind": "Journals",
-      "doi": "10.1002/advs.79120",
-      "collected_from": "epmc-biologics",
-      "subjects": [
-        "Other modalities"
-      ],
-      "methods": [
-        "ADMET & properties"
-      ],
-      "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
       "id": "doi:10.1016/j.drudis.2026.104868",
       "title": "Ribonuclease-targeting chimeras: A new frontier in RNA-targeted drug discovery.",
       "url": "https://doi.org/10.1016/j.drudis.2026.104868",
@@ -10457,27 +10883,6 @@
       "relevance": 80,
       "first_seen": "2026-12-05T07:48:20+00:00",
       "last_seen": "2026-12-10T03:04:00+00:00"
-    },
-    {
-      "id": "https://arxiv.org/abs/2612.05675",
-      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
-      "url": "https://arxiv.org/abs/2612.05675v1",
-      "published": "2026-12-03",
-      "source": "arXiv",
-      "kind": "Preprints",
-      "doi": null,
-      "collected_from": "arxiv",
-      "subjects": [
-        "Protein design"
-      ],
-      "methods": [
-        "Generative design",
-        "AI & machine learning",
-        "Data & software"
-      ],
-      "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119584",
@@ -10534,8 +10939,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/ptr.70549",
@@ -10554,8 +10959,8 @@
         "Experimental discovery"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.64898/2026.12.01.770663",
@@ -10574,7 +10979,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-05T17:14:16+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/ne-faycal/matssl",
@@ -10677,25 +11082,6 @@
       "last_seen": "2026-12-17T05:53:54+00:00"
     },
     {
-      "id": "doi:10.1002/advs.79130",
-      "title": "Multimodal Data Integration Stratifies Gastric Cancer and Highlights MERTK + Macrophages as a Potential Therapeutic Target.",
-      "url": "https://doi.org/10.1002/advs.79130",
-      "published": "2026-12-03",
-      "source": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
-      "kind": "Journals",
-      "doi": "10.1002/advs.79130",
-      "collected_from": "epmc-biologics",
-      "subjects": [
-        "Target discovery"
-      ],
-      "methods": [
-        "AI & machine learning"
-      ],
-      "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
       "id": "doi:10.1021/acs.jmedchem.6c01585",
       "title": "Gold(I) Thiolates Featuring NSAID Moieties as Multitarget Derivatives in Colon Cancer Cells",
       "url": "https://doi.org/10.1021/acs.jmedchem.6c01585",
@@ -10730,8 +11116,8 @@
         "Generative design"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1039/d6sc07507j",
@@ -10903,8 +11289,8 @@
         "Experimental discovery"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.ejmech.2026.119577",
@@ -10925,27 +11311,6 @@
       "relevance": 85,
       "first_seen": "2026-12-08T23:34:42+00:00",
       "last_seen": "2026-12-10T03:04:00+00:00"
-    },
-    {
-      "id": "doi:10.18632/aging.206447",
-      "title": "Precious3GPT: multimodal multi-species multi-omics multi-tissue transformer for aging research and drug discovery.",
-      "url": "https://doi.org/10.18632/aging.206447",
-      "published": "2026-12-02",
-      "source": "Aging",
-      "kind": "Journals",
-      "doi": "10.18632/aging.206447",
-      "collected_from": "epmc-biologics",
-      "subjects": [
-        "Small molecules",
-        "Target discovery"
-      ],
-      "methods": [
-        "AI & machine learning",
-        "Data & software"
-      ],
-      "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
     },
     {
       "id": "doi:10.1002/med.70137",
@@ -10988,27 +11353,6 @@
       "last_seen": "2026-12-08T23:34:42+00:00"
     },
     {
-      "id": "doi:10.1126/sciadv.ady1529",
-      "title": "High-throughput antibody screening with high-quality factor nanophotonics and bioprinting.",
-      "url": "https://doi.org/10.1126/sciadv.ady1529",
-      "published": "2026-12-02",
-      "source": "Science advances",
-      "kind": "Journals",
-      "doi": "10.1126/sciadv.ady1529",
-      "collected_from": "epmc-biologics",
-      "subjects": [
-        "Antibodies",
-        "Protein design"
-      ],
-      "methods": [
-        "Generative design",
-        "Experimental discovery"
-      ],
-      "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
       "id": "https://github.com/Corollary-Labs-bio/awesome-ai-for-science",
       "title": "Corollary-Labs-bio/awesome-ai-for-science",
       "url": "https://github.com/Corollary-Labs-bio/awesome-ai-for-science",
@@ -11049,8 +11393,8 @@
         "Experimental discovery"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013201/v1",
@@ -11074,46 +11418,6 @@
       "last_seen": "2026-12-04T01:06:36+00:00"
     },
     {
-      "id": "doi:10.1021/acssynbio.6c00404",
-      "title": "uSort-M: Scalable Isolation of User-Defined Sequences from Diverse Pooled Libraries.",
-      "url": "https://doi.org/10.1021/acssynbio.6c00404",
-      "published": "2026-12-02",
-      "source": "ACS synthetic biology",
-      "kind": "Journals",
-      "doi": "10.1021/acssynbio.6c00404",
-      "collected_from": "epmc-biologics",
-      "subjects": [
-        "Protein design"
-      ],
-      "methods": [
-        "Generative design",
-        "Data & software",
-        "Experimental discovery"
-      ],
-      "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
-      "id": "doi:10.64898/2026.11.30.768551",
-      "title": "Targeting CBX2 induces DNA damage, mitotic stress and cell death in glioblastoma",
-      "url": "https://doi.org/10.64898/2026.11.30.768551",
-      "published": "2026-12-02",
-      "source": "Europe PMC",
-      "kind": "Preprints",
-      "doi": "10.64898/2026.11.30.768551",
-      "collected_from": "epmc-biologics",
-      "subjects": [
-        "Target discovery"
-      ],
-      "methods": [
-        "Experimental discovery"
-      ],
-      "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
       "id": "doi:10.3390/molecules31234407",
       "title": "Recent Advances in the Total Synthesis and Structure-Activity Relationship of Nimbolide, a C- seco Limonoid from Azadirachta indica .",
       "url": "https://doi.org/10.3390/molecules31234407",
@@ -11130,27 +11434,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
-      "id": "doi:10.1007/s13577-026-01472-3",
-      "title": "Non-coding RNA-mediated regulation of fibroblast-like synoviocytes in rheumatoid arthritis: mechanisms and therapeutic potential.",
-      "url": "https://doi.org/10.1007/s13577-026-01472-3",
-      "published": "2026-12-02",
-      "source": "Human cell",
-      "kind": "Journals",
-      "doi": "10.1007/s13577-026-01472-3",
-      "collected_from": "epmc-biologics",
-      "subjects": [
-        "Target discovery"
-      ],
-      "methods": [
-        "Experimental discovery"
-      ],
-      "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.2174/0113895575516052261123045327",
@@ -11169,8 +11454,8 @@
         "Experimental discovery"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013211/v1",
@@ -11358,26 +11643,6 @@
       ],
       "relevance": 75,
       "first_seen": "2026-12-04T01:06:36+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
-      "id": "doi:10.64898/2026.12.01.770416",
-      "title": "Topological characterization of combinatorial fitness landscapes using merge trees",
-      "url": "https://doi.org/10.64898/2026.12.01.770416",
-      "published": "2026-12-02",
-      "source": "Europe PMC",
-      "kind": "Preprints",
-      "doi": "10.64898/2026.12.01.770416",
-      "collected_from": "epmc-biologics",
-      "subjects": [
-        "Protein design"
-      ],
-      "methods": [
-        "Generative design",
-        "Data & software"
-      ],
-      "relevance": 75,
-      "first_seen": "2026-12-17T20:35:01+00:00",
       "last_seen": "2026-12-17T20:35:01+00:00"
     },
     {
@@ -11619,8 +11884,8 @@
         "AI & machine learning"
       ],
       "relevance": 95,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.21203/rs.3.rs-11917977/v1",
@@ -11736,8 +12001,8 @@
         "AI & machine learning"
       ],
       "relevance": 90,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.26434/chemrxiv.15013105/v1",
@@ -12034,8 +12299,8 @@
         "ADMET & properties"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/IkhlasQass19/Biochem-atlas",
@@ -12082,7 +12347,7 @@
       ],
       "relevance": 85,
       "first_seen": "2026-12-10T03:04:00+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1038/s44386-026-00089-8",
@@ -12203,8 +12468,8 @@
         "Data & software"
       ],
       "relevance": 85,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/cmdc.70592",
@@ -12345,7 +12610,7 @@
       ],
       "relevance": 80,
       "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.3389/fcvm.2026.2002237",
@@ -12365,8 +12630,8 @@
         "Experimental discovery"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jcim.6c03049",
@@ -12424,28 +12689,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
-    },
-    {
-      "id": "doi:10.14336/ad.2026.1388",
-      "title": "Direct Activation of AMPK Prolongs Lifespan in Model Organisms: Implications and Research Challenges.",
-      "url": "https://doi.org/10.14336/ad.2026.1388",
-      "published": "2026-12-01",
-      "source": "Aging and disease",
-      "kind": "Journals",
-      "doi": "10.14336/ad.2026.1388",
-      "collected_from": "epmc-biologics",
-      "subjects": [
-        "Small molecules",
-        "Target discovery"
-      ],
-      "methods": [
-        "Experimental discovery"
-      ],
-      "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/ChimdinduDenalexOrakwue/thermoab",
@@ -12504,8 +12749,8 @@
         "Discovery research"
       ],
       "relevance": 80,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://github.com/neurocare-iiitd/rorgt-stereoisomer-potency-prediction",
@@ -12649,8 +12894,8 @@
         "Experimental discovery"
       ],
       "relevance": 70,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02895",
@@ -12710,8 +12955,8 @@
         "Experimental discovery"
       ],
       "relevance": 70,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/cns.71319",
@@ -12730,8 +12975,8 @@
         "Experimental discovery"
       ],
       "relevance": 65,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1002/cam4.72551",
@@ -12913,7 +13158,7 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-11T10:16:15+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.molpharmaceut.6c01318",
@@ -12950,8 +13195,8 @@
         "ADMET & properties"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.3389/fnagi.2026.2010577",
@@ -12969,8 +13214,8 @@
         "AI & machine learning"
       ],
       "relevance": 60,
-      "first_seen": "2026-12-17T20:35:01+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.molpharmaceut.6c00749",
@@ -13029,7 +13274,31 @@
       ],
       "relevance": 60,
       "first_seen": "2026-12-05T17:14:16+00:00",
-      "last_seen": "2026-12-17T20:35:01+00:00"
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.3389/fphar.2026.1955371",
+      "title": "Computational approaches for phytochemical-based antimalarial drug discovery: targeting metabolic enzymes in Plasmodium falciparum .",
+      "url": "https://doi.org/10.3389/fphar.2026.1955371",
+      "published": "2026-11-30",
+      "source": "Frontiers in pharmacology",
+      "kind": "Journals",
+      "doi": "10.3389/fphar.2026.1955371",
+      "collected_from": "epmc-biologics",
+      "subjects": [
+        "Small molecules",
+        "Target discovery"
+      ],
+      "methods": [
+        "Docking & screening",
+        "Affinity & simulation",
+        "ADMET & properties",
+        "AI & machine learning",
+        "Experimental discovery"
+      ],
+      "relevance": 100,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1093/gpbjnl/qzag114",
@@ -13210,6 +13479,67 @@
       "relevance": 90,
       "first_seen": "2026-12-02T21:38:49+00:00",
       "last_seen": "2026-12-09T11:25:24+00:00"
+    },
+    {
+      "id": "doi:10.3390/cells15232186",
+      "title": "Zebrafish as a Model for Sleep Regulation: Mechanistic Evidence and Limits of Therapeutic Inference.",
+      "url": "https://doi.org/10.3390/cells15232186",
+      "published": "2026-11-30",
+      "source": "Cells",
+      "kind": "Journals",
+      "doi": "10.3390/cells15232186",
+      "collected_from": "epmc-biologics",
+      "subjects": [
+        "Target discovery"
+      ],
+      "methods": [
+        "ADMET & properties",
+        "Experimental discovery"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.3389/fphar.2026.1946658",
+      "title": "Toward an AI-enabled multi-omics-to-design framework for livestock Science.",
+      "url": "https://doi.org/10.3389/fphar.2026.1946658",
+      "published": "2026-11-30",
+      "source": "Frontiers in pharmacology",
+      "kind": "Journals",
+      "doi": "10.3389/fphar.2026.1946658",
+      "collected_from": "epmc-biologics",
+      "subjects": [
+        "Discovery methods"
+      ],
+      "methods": [
+        "Generative design",
+        "Experimental discovery"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.2174/0115665240525540261120044524",
+      "title": "Endometriosis-Associated Pain and Traditional Chinese Medicine- Derived Pharmacological Leads: A Narrative Review.",
+      "url": "https://doi.org/10.2174/0115665240525540261120044524",
+      "published": "2026-11-30",
+      "source": "Current molecular medicine",
+      "kind": "Journals",
+      "doi": "10.2174/0115665240525540261120044524",
+      "collected_from": "epmc-biologics",
+      "subjects": [
+        "Small molecules",
+        "Target discovery"
+      ],
+      "methods": [
+        "ADMET & properties",
+        "Experimental discovery"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02721",
@@ -13409,6 +13739,26 @@
       "relevance": 70,
       "first_seen": "2026-12-01T02:06:31+00:00",
       "last_seen": "2026-12-13T13:29:28+00:00"
+    },
+    {
+      "id": "doi:10.3389/fphar.2026.1997009",
+      "title": "Monoclonal antibodies in immune-related eye diseases: clinical pharmacy practice from targeted therapy to adverse reaction management.",
+      "url": "https://doi.org/10.3389/fphar.2026.1997009",
+      "published": "2026-11-30",
+      "source": "Frontiers in pharmacology",
+      "kind": "Journals",
+      "doi": "10.3389/fphar.2026.1997009",
+      "collected_from": "epmc-biologics",
+      "subjects": [
+        "Antibodies"
+      ],
+      "methods": [
+        "ADMET & properties",
+        "Data & software"
+      ],
+      "relevance": 65,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02523",
@@ -13669,6 +14019,29 @@
       "relevance": 95,
       "first_seen": "2026-12-01T02:06:31+00:00",
       "last_seen": "2026-12-02T21:38:49+00:00"
+    },
+    {
+      "id": "doi:10.3390/ijms272310839",
+      "title": "PIWI-Interacting RNAs as an Emerging, Machine-Learning-Driven Therapeutic Target Class in Cancer.",
+      "url": "https://doi.org/10.3390/ijms272310839",
+      "published": "2026-11-29",
+      "source": "International journal of molecular sciences",
+      "kind": "Journals",
+      "doi": "10.3390/ijms272310839",
+      "collected_from": "epmc-biologics",
+      "subjects": [
+        "Target discovery",
+        "Other modalities"
+      ],
+      "methods": [
+        "Docking & screening",
+        "AI & machine learning",
+        "Data & software",
+        "Experimental discovery"
+      ],
+      "relevance": 95,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1007/s11030-026-11773-2",
@@ -14164,6 +14537,25 @@
       "last_seen": "2026-12-08T23:34:42+00:00"
     },
     {
+      "id": "doi:10.1016/j.ibneur.2026.11.008",
+      "title": "Post-translational modification crosstalk and systems-level network failure in neurodegeneration.",
+      "url": "https://doi.org/10.1016/j.ibneur.2026.11.008",
+      "published": "2026-11-28",
+      "source": "IBRO neuroscience reports",
+      "kind": "Journals",
+      "doi": "10.1016/j.ibneur.2026.11.008",
+      "collected_from": "epmc-biologics",
+      "subjects": [
+        "Discovery methods"
+      ],
+      "methods": [
+        "Generative design"
+      ],
+      "relevance": 60,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
       "id": "doi:10.1186/s13321-026-01341-z",
       "title": "ChemPrompt: a genetic algorithm-based prompt engineering framework for enhanced QSAR prediction with large language models",
       "url": "https://doi.org/10.1186/s13321-026-01341-z",
@@ -14205,6 +14597,48 @@
       "relevance": 90,
       "first_seen": "2026-11-27T13:52:58+00:00",
       "last_seen": "2026-12-11T10:16:15+00:00"
+    },
+    {
+      "id": "doi:10.3389/fpls.2026.2011592",
+      "title": "Synthetic biology-enabled plant molecular farming for vaccines and monoclonal antibodies.",
+      "url": "https://doi.org/10.3389/fpls.2026.2011592",
+      "published": "2026-11-27",
+      "source": "Frontiers in plant science",
+      "kind": "Journals",
+      "doi": "10.3389/fpls.2026.2011592",
+      "collected_from": "epmc-biologics",
+      "subjects": [
+        "Antibodies",
+        "Protein design"
+      ],
+      "methods": [
+        "Generative design",
+        "AI & machine learning"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
+    },
+    {
+      "id": "doi:10.3389/fcimb.2026.1920199",
+      "title": "Quorum-sensing inhibitors as next-generation anti-virulence agents: Mechanisms, chemical advances, and translational challenges in combating antimicrobial resistance.",
+      "url": "https://doi.org/10.3389/fcimb.2026.1920199",
+      "published": "2026-11-27",
+      "source": "Frontiers in cellular and infection microbiology",
+      "kind": "Journals",
+      "doi": "10.3389/fcimb.2026.1920199",
+      "collected_from": "epmc-biologics",
+      "subjects": [
+        "Small molecules",
+        "Target discovery"
+      ],
+      "methods": [
+        "ADMET & properties",
+        "Experimental discovery"
+      ],
+      "relevance": 85,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "https://arxiv.org/abs/2611.38250",
@@ -14532,6 +14966,25 @@
       "relevance": 60,
       "first_seen": "2026-11-28T00:03:28+00:00",
       "last_seen": "2026-12-11T10:16:15+00:00"
+    },
+    {
+      "id": "doi:10.3389/fchem.2026.1972876",
+      "title": "Measuring the brain proteome: a review of quantitative neuroproteomics.",
+      "url": "https://doi.org/10.3389/fchem.2026.1972876",
+      "published": "2026-11-27",
+      "source": "Frontiers in chemistry",
+      "kind": "Journals",
+      "doi": "10.3389/fchem.2026.1972876",
+      "collected_from": "epmc-biologics",
+      "subjects": [
+        "Target discovery"
+      ],
+      "methods": [
+        "Generative design"
+      ],
+      "relevance": 60,
+      "first_seen": "2026-12-18T05:25:36+00:00",
+      "last_seen": "2026-12-18T05:25:36+00:00"
     },
     {
       "id": "doi:10.1016/j.jhepr.2026.102110",
@@ -52165,84 +52618,84 @@
       "id": "epmc-chem",
       "name": "Europe PMC · chemistry & discovery",
       "url": "https://europepmc.org",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
       "candidates": 400,
-      "accepted": 121,
+      "accepted": 127,
       "limited": true
     },
     {
       "id": "epmc-biologics",
       "name": "Europe PMC · biologics & targets",
       "url": "https://europepmc.org",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
       "candidates": 300,
-      "accepted": 142,
+      "accepted": 140,
       "limited": true
     },
     {
       "id": "epmc-modalities",
       "name": "Europe PMC · emerging modalities",
       "url": "https://europepmc.org",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
       "candidates": 200,
-      "accepted": 44,
+      "accepted": 45,
       "limited": true
     },
     {
       "id": "arxiv",
       "name": "arXiv",
       "url": "https://arxiv.org",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
       "candidates": 35,
-      "accepted": 30,
+      "accepted": 29,
       "limited": false
     },
     {
       "id": "jcheminf",
       "name": "Journal of Cheminformatics",
       "url": "https://jcheminf.biomedcentral.com/",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
-      "candidates": 9,
-      "accepted": 4,
+      "candidates": 5,
+      "accepted": 3,
       "limited": false
     },
     {
       "id": "jcim",
       "name": "Journal of Chemical Information and Modeling",
       "url": "https://pubs.acs.org/journal/jcisd8",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
-      "candidates": 57,
-      "accepted": 29,
+      "candidates": 56,
+      "accepted": 28,
       "limited": false
     },
     {
       "id": "jmedchem",
       "name": "Journal of Medicinal Chemistry",
       "url": "https://pubs.acs.org/journal/jmcmar",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T05:53:54+00:00",
-      "status": "error",
-      "candidates": 0,
-      "accepted": 0,
-      "message": "HTTPError: HTTP Error 429: Too Many Requests"
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
+      "status": "ok",
+      "candidates": 54,
+      "accepted": 37,
+      "limited": false
     },
     {
       "id": "acs-medchem-letters",
       "name": "ACS Medicinal Chemistry Letters",
       "url": "https://pubs.acs.org/journal/amclct",
-      "checked_at": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
       "last_success": null,
       "status": "error",
       "candidates": 0,
@@ -52253,7 +52706,7 @@
       "id": "acs-pharmacol-transl",
       "name": "ACS Pharmacology & Translational Science",
       "url": "https://pubs.acs.org/journal/aptsfn",
-      "checked_at": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
       "last_success": null,
       "status": "error",
       "candidates": 0,
@@ -52264,21 +52717,21 @@
       "id": "nature-methods",
       "name": "Nature Methods",
       "url": "https://www.nature.com/nmeth",
-      "checked_at": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
       "last_success": "2026-12-17T20:35:01+00:00",
-      "status": "ok",
-      "candidates": 42,
-      "accepted": 4,
-      "limited": false
+      "status": "error",
+      "candidates": 0,
+      "accepted": 0,
+      "message": "HTTPError: HTTP Error 429: Too Many Requests"
     },
     {
       "id": "nature-chemical-biology",
       "name": "Nature Chemical Biology",
       "url": "https://www.nature.com/nchembio",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
-      "candidates": 12,
+      "candidates": 11,
       "accepted": 1,
       "limited": false
     },
@@ -52286,10 +52739,10 @@
       "id": "nature-biotechnology",
       "name": "Nature Biotechnology",
       "url": "https://www.nature.com/nbt",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
-      "candidates": 5,
+      "candidates": 4,
       "accepted": 0,
       "limited": false
     },
@@ -52297,10 +52750,10 @@
       "id": "nature-machine-intelligence",
       "name": "Nature Machine Intelligence",
       "url": "https://www.nature.com/natmachintell",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
-      "candidates": 16,
+      "candidates": 14,
       "accepted": 0,
       "limited": false
     },
@@ -52308,7 +52761,7 @@
       "id": "nature-computational-science",
       "name": "Nature Computational Science",
       "url": "https://www.nature.com/natcomputsci",
-      "checked_at": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
       "last_success": null,
       "status": "error",
       "candidates": 0,
@@ -52319,52 +52772,52 @@
       "id": "nature-communications",
       "name": "Nature Communications",
       "url": "https://www.nature.com/ncomms",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
-      "status": "ok",
-      "candidates": 100,
-      "accepted": 4,
-      "limited": true
-    },
-    {
-      "id": "communications-chemistry",
-      "name": "Communications Chemistry",
-      "url": "https://www.nature.com/commschem",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
-      "status": "ok",
-      "candidates": 15,
-      "accepted": 1,
-      "limited": false
-    },
-    {
-      "id": "scientific-reports",
-      "name": "Scientific Reports",
-      "url": "https://www.nature.com/srep",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
       "candidates": 100,
       "accepted": 3,
       "limited": true
     },
     {
+      "id": "communications-chemistry",
+      "name": "Communications Chemistry",
+      "url": "https://www.nature.com/commschem",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-17T20:35:01+00:00",
+      "status": "error",
+      "candidates": 0,
+      "accepted": 0,
+      "message": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
+      "id": "scientific-reports",
+      "name": "Scientific Reports",
+      "url": "https://www.nature.com/srep",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-17T20:35:01+00:00",
+      "status": "error",
+      "candidates": 0,
+      "accepted": 0,
+      "message": "HTTPError: HTTP Error 429: Too Many Requests"
+    },
+    {
       "id": "chemrxiv",
       "name": "ChemRxiv",
       "url": "https://chemrxiv.org",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
       "candidates": 100,
-      "accepted": 16,
+      "accepted": 17,
       "limited": true
     },
     {
       "id": "rdkit-blog",
       "name": "RDKit Blog",
       "url": "https://greglandrum.github.io/rdkit-blog/",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
       "candidates": 0,
       "accepted": 0,
@@ -52374,8 +52827,8 @@
       "id": "iwatobipen",
       "name": "iwatobipen",
       "url": "https://iwatobipen.wordpress.com",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
       "candidates": 1,
       "accepted": 1,
@@ -52385,10 +52838,10 @@
       "id": "opentargets",
       "name": "Open Targets",
       "url": "https://blog.opentargets.org",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
-      "candidates": 1,
+      "candidates": 0,
       "accepted": 0,
       "limited": false
     },
@@ -52396,8 +52849,8 @@
       "id": "chembl",
       "name": "ChEMBL Blog",
       "url": "https://chembl.blogspot.com",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
       "candidates": 2,
       "accepted": 2,
@@ -52407,32 +52860,32 @@
       "id": "this-week-cheminformatics",
       "name": "This Week in Cheminformatics",
       "url": "https://thisweekincheminformatics.substack.com",
-      "checked_at": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
       "last_success": "2026-12-17T20:35:01+00:00",
-      "status": "ok",
-      "candidates": 2,
-      "accepted": 2,
-      "limited": false
+      "status": "error",
+      "candidates": 0,
+      "accepted": 0,
+      "message": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "rowan-newsletter",
       "name": "Rowan Newsletter",
       "url": "https://rowansci.substack.com",
-      "checked_at": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
       "last_success": "2026-12-17T20:35:01+00:00",
-      "status": "ok",
+      "status": "error",
       "candidates": 0,
       "accepted": 0,
-      "limited": false
+      "message": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "macs-in-chemistry",
       "name": "Macs in Chemistry",
       "url": "https://macinchem.org",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
-      "candidates": 8,
+      "candidates": 6,
       "accepted": 1,
       "limited": false
     },
@@ -52440,8 +52893,8 @@
       "id": "noel-oblog",
       "name": "Noel O'Blog",
       "url": "https://baoilleach.blogspot.com",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
       "candidates": 0,
       "accepted": 0,
@@ -52451,19 +52904,19 @@
       "id": "medchem-ash",
       "name": "Medicinal Chemistry · Ash Jogalekar",
       "url": "https://medchemash.substack.com",
-      "checked_at": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
       "last_success": "2026-12-17T20:35:01+00:00",
-      "status": "ok",
-      "candidates": 3,
-      "accepted": 2,
-      "limited": false
+      "status": "error",
+      "candidates": 0,
+      "accepted": 0,
+      "message": "HTTPError: HTTP Error 403: Forbidden"
     },
     {
       "id": "drugdiscovery-net",
       "name": "DrugDiscovery.NET",
       "url": "https://www.drugdiscovery.net",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
       "candidates": 0,
       "accepted": 0,
@@ -52473,7 +52926,7 @@
       "id": "chem-bla-ics",
       "name": "chem-bla-ics · Linked Chemistry",
       "url": "https://chem-bla-ics.linkedchemistry.info",
-      "checked_at": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
       "last_success": null,
       "status": "error",
       "candidates": 0,
@@ -52484,11 +52937,11 @@
       "id": "github",
       "name": "GitHub · tools & releases",
       "url": "https://github.com",
-      "checked_at": "2026-12-17T20:35:01+00:00",
-      "last_success": "2026-12-17T20:35:01+00:00",
+      "checked_at": "2026-12-18T05:25:36+00:00",
+      "last_success": "2026-12-18T05:25:36+00:00",
       "status": "ok",
       "candidates": 60,
-      "accepted": 53,
+      "accepted": 54,
       "limited": true
     }
   ],
